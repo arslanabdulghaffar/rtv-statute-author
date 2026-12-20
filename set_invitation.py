@@ -12,7 +12,7 @@ END = "<!-- AUTHOR_SCHEDULE_END -->"
 
 def update(invitation, extension_approval=None):
     path = ROOT / "AUTHOR_SCHEDULE.json"
-    value = json.loads(path.read_text())
+    value = json.loads(path.read_bytes().decode("utf-8"))
     invited = date.fromisoformat(invitation)
     if value["invitation_date"] not in (None, invited.isoformat()):
         raise ValueError("The invitation date is already recorded; do not restart the clock")
@@ -36,10 +36,10 @@ def update(invitation, extension_approval=None):
         f"Approved extension days used: **{value['extension_days']}**."
     )
     readme = ROOT / "README.md"
-    before, remaining = readme.read_text().split(START, 1)
+    before, remaining = readme.read_bytes().decode("utf-8").split(START, 1)
     _, after = remaining.split(END, 1)
-    readme.write_text(before + START + "\n" + text + "\n" + END + after)
-    path.write_text(json.dumps(value, indent=2) + "\n")
+    readme.write_bytes((before + START + "\n" + text + "\n" + END + after).encode("utf-8"))
+    path.write_bytes((json.dumps(value, indent=2) + "\n").encode("utf-8"))
     return value
 
 
