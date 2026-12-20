@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "link_checked_date": "2026-12-21",
+  "author_legal_verification_date": null,
+  "families": [
+    {
+      "id": "N1",
+      "jurisdictions": [
+        "United States — California",
+        "Germany"
+      ],
+      "sources": [
+        {
+          "citation": "California Vehicle Code §21760",
+          "official_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21760."
+        },
+        {
+          "citation": "Straßenverkehrs-Ordnung (StVO) §5(4)",
+          "official_url": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "jurisdictions": [
+        "Republic of Korea"
+      ],
+      "version_scope": "Historical versions immediately before and from 2022-07-12; independently verify applicability.",
+      "sources": [
+        {
+          "citation": "Road Traffic Act (도로교통법), Article 27(1)",
+          "official_url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030975017"
+        },
+        {
+          "citation": "Act No.18741, 2022-01-11, version effective 2022-07-12, Article 27",
+          "official_url": "https://www.law.go.kr/법령/도로교통법/(20220712,18741,20220111)/제27조"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "jurisdictions": [
+        "United States — New York State outside New York City",
+        "United States — New York City"
+      ],
+      "sources": [
+        {
+          "citation": "New York Vehicle and Traffic Law §1111(d)(2)",
+          "official_url": "https://www.nysenate.gov/legislation/laws/VAT/1111"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "jurisdictions": [
+        "Republic of Korea"
+      ],
+      "sources": [
+        {
+          "citation": "Road Traffic Act (도로교통법), Articles 12(1) and 27(7)",
+          "official_url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030975017"
+        }
+      ]
+    }
+  ]
+}
